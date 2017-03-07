@@ -1,0 +1,1 @@
+Projet pour faciliter la gestion des projets où les participants ne sont pas égaux sur l'énergie, le temps et les compétences à apporter dans le projet
